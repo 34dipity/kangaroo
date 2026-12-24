@@ -5,7 +5,7 @@ Continuous test runner for Gleam with affected-test selection.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/kangaroo.git
+git clone https://github.com/34dipity/kangaroo.git
 cd kangaroo/cli
 gleam deps download
 ```
